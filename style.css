@@ -1,0 +1,35 @@
+.calculator {
+  max-width: 350px;
+  margin: 50px auto;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+textarea {
+  resize: none;
+  height: 80px;
+  font-size: 1.5rem;
+  text-align: right;
+}
+button {
+  width: 100%;
+  font-size: 1.2rem;
+  padding: 15px;
+}
+.calculator-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(5, 40px);
+  gap: 10px;
+}
+
+.equal-btn {
+  grid-row: 4 / span 2;
+  grid-column: 4 / 5;
+  height: 100%;
+}
+
+.zero-btn {
+  grid-column: 1 / span 2;
+}
+
